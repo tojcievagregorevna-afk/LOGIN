@@ -1,0 +1,48 @@
+.main {
+  width: 500px;
+  height: 700px;
+  background-color: rgba(255, 1, 1, 0.375);
+  margin: 200px auto;
+  border-radius: 30px;
+  padding-left: 50px;
+  backdrop-filter: blur(29px);
+}
+
+body {
+  background-image: url(https://wallpapers.com/images/hd/netflix-background-gs7hjuwvv2g0e9fj.jpg);
+  background-size: cover;
+}
+
+.main input {
+  width: 350px;
+  height: 50px;
+  color: black;
+  margin-top: 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 25px;
+  padding-left: 30px;
+}
+
+.main button {
+  width: 300px;
+  height: 40px;
+  color: aliceblue;
+  background-color: rgba(0, 0, 0, 0.414);
+  border-radius: 30px;
+  border: none;
+  font-size: 25px;
+  margin-top: 30px;
+  margin-left: 50px;
+}
+
+.main h1 {
+  margin-top: 1px;
+  font-size: 50px;
+  color: black;
+  margin-left: 120px;
+}
+
+.chek input {
+  width: 20px;
+}
